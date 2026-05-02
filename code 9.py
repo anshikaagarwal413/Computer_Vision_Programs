@@ -5,9 +5,8 @@ face_cascade = cv2.CascadeClassifier(
 )
 
 print('done')
-git config --global user.name "Anshika Agarwal"
-git config --global user.email "tumhara_email@gmail.com"
 cap = cv2.VideoCapture(0)
+
 
 while True:
     status, img = cap.read()
